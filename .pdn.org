@@ -12,10 +12,10 @@ Unknown > =3 Bytes= /TODO: Figure out what this even is/
 Near the beginning of a .pdn file is an XML styled header containing basic information about the project file such as it's resolution, layer count, and more.
 
 *** thumb png
-This section of the XML header defines the project file's thumbnail; however, the raw thumbnail is split into 6-bit segments that then get encoded into an ASCII string that represents the thumbnail in-file.
+This section of the XML header defines the project file's thumbnail, but this doesn't actually represent the raw thumbnail data. Rather, the raw thumbnail is split into 6-bit segments that then get translated into ASCII characters, and then those get strung together into an ASCII string that represents the thumbnail in-file.
 
 
-The cipher for which binary value each ASCII character pertains to is as follows...
+The cipher for which ASCII character each raw 6-bit value pertains to is as follows...
 
 ||xxx000|xxx001|xxx010|xxx011|xxx100|xxx101|xxx110|xxx111|
 |000xxx|A|B|C|D|E|F|G|H|
