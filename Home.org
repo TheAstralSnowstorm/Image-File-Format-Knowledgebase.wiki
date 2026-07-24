@@ -1,3 +1,19 @@
 Hello everybody, and welcome to the Image File Format Knowledgebase!
 
 With this wiki, I aim to provide as much information as possible for as many image file formats as possible whether mainstream or obscure.
+
+** Index
+*** Common formats
+
+|Extension|Full Name (if applicable)|Status|Description|
+|||||
+
+*** Software-specific formats
+
+|Extension|Full Name (if applicable)|Status|Description|
+|[[https://github.com/TheAstralSnowstorm/Image-File-Format-Knowledgebase/wiki/.pdn][.pdn]]||Mostly incomplete|Project file format for paint.net|
+
+*** Misc. formats
+
+|Extension|Full Name (if applicable)|Status|Description|
+|[[https://github.com/TheAstralSnowstorm/Image-File-Format-Knowledgebase/wiki/.zdt][.zdt]]||Mostly incomplete|A graphics file format used by TECH Win|
