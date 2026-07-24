@@ -2,6 +2,8 @@ Hello everybody, and welcome to the Image File Format Knowledgebase!
 
 With this wiki, I aim to provide as much information as possible for as many image file formats as possible whether mainstream or obscure.
 
+This Wiki is a massive work in progress, don't expect to see much here as of right now.
+
 ** Index
 *** Common formats
 
