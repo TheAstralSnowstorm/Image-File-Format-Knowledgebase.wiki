@@ -1,4 +1,4 @@
-ZDT (Not to be confused with /Zhongwen Development Tool/) is a graphics file format used by TECH Win, or at least that's all that's ever been said about it on Wikipedia. Beyond that, knowledge of how exactly it works is highly elusive, and will likely require reverse engineering the software that uses this format. I'm largely putting this here to hopefully spark some discussion around it.
+ZDT (Not to be confused with /Zhongwen Development Tool/) is a graphics file format used by TECH Win, or at least that's all that's ever been said about it on Wikipedia. Beyond that, knowledge of how exactly it works is highly elusive, and will likely require reverse engineering the software that uses this format.
 
 *Compatible with*: /N/A/
 
