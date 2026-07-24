@@ -1,1 +1,1 @@
-Welcome to the Image-File-Format-Knowledgebase wiki!
+Hello everybody, and welcome to the Image File Format Knowledgebase!
