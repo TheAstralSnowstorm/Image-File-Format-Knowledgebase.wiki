@@ -4,6 +4,6 @@ ZDT (Not to be confused with /Zhongwen Development Tool/) is a graphics file for
 
 ** How is the data stored?
 
-Magic number > =0x78, 0x9C=
+Offset 0..1 > =0x78, 0x9C= > Magic number
 
 /TODO: What even is this file format? How does it actually store the image data?/
