@@ -4,9 +4,9 @@ PDN is the extension for paint.net project files which as of right now are only 
 
 ** How is the data stored?
 
-Magic number > =0x50, 0x44, 0x4E, 0x33 (PDN3)= /May vary depending on the version of paint.net/
+Offset 0..3 > =0x50, 0x44, 0x4E, 0x33 (PDN3)= > Magic Number /May vary depending on the version of paint.net/
 
-Unknown > =3 Bytes= /TODO: Figure out what this even is/
+Offset 4..6 > XML header length
 
 ** XML header
 Near the beginning of a .pdn file is an XML styled header containing basic information about the project file such as it's resolution, layer count, and more.
