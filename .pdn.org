@@ -27,7 +27,7 @@ The cipher for which ASCII character each raw 6-bit value pertains to is as foll
 |110xxx|w|x|y|z|0|1|2|3|
 |111xxx|4|5|6|7|8|9|+|/|
 
-The 'thumb png' ASCII string always ends with '='.
+The 'thumb png' ASCII string usually ends with '=' and may not actually be required.
 
 ** As far as everything else goes...
 
