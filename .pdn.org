@@ -4,7 +4,7 @@ PDN is the extension for paint.net project files which as of right now are only 
 
 ** How is the data stored?
 
-Offset 0..3 > =0x50, 0x44, 0x4E, 0x33 (PDN3)= > Magic number /May vary depending on the version of paint.net/
+Offset 0..3 > =0x50, 0x44, 0x4E, 0x33 (PDN3)= > Magic number   /(May vary depending on the version of paint.net)/
 
 Offset 4..6 > XML header length
 
