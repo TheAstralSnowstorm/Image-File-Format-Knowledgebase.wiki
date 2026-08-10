@@ -37,4 +37,4 @@ The 'thumb png' ASCII string usually ends with '=' and may not actually be requi
 
 *XML header length* : If this value near at the beginning of the file and the actual XML header's length in file are mismatched, paint.net will refuse to load the project file.
 
-*Layer data (Resolution)* : When the resolution as defined per layer is tampered with, changing the order of the layers will cause paint.net to instantly crash, but every other tested interaction works fine.
+*Resolution re-definition* : When the resolution as first defined after the XML Header is tampered with, changing the order of the layers will cause paint.net to instantly crash, but every other tested interaction works fine.
