@@ -8,7 +8,7 @@ This Wiki is a massive work in progress, don't expect to see much here as of rig
 *** Common formats
 
 |Extension|Full Name (if applicable)|Status|Description|
-|||||
+|[[https://github.com/TheAstralSnowstorm/Image-File-Format-Knowledgebase/wiki/.jpg][.jpg]]|Joint Photographic Experts Group|Mostly incomplete|Lossy image compression format from 1992 based on the discrete cosine transform|
 
 *** Software-specific formats
 
