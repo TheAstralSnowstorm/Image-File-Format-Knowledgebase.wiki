@@ -1,0 +1,2 @@
+*** Notes
+JPEG stores resolution in big-endian order.
